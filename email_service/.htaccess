@@ -1,0 +1,7 @@
+# Blocks direct HTTP access to config.php, which holds the real SMTP
+# password. Defense in depth for the current in-webroot layout -- see
+# README.md's "Known follow-up" section for the planned outside-web-root
+# alternative.
+<Files "config.php">
+    Require all denied
+</Files>

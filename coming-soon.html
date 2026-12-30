@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Something amazing is coming soon to SourceIO. Stay tuned!">
+  <meta name="theme-color" content="#050707">
+  <title>Coming Soon | SourceIO</title>
+
+    <!-- Favicon -->
+<link rel="icon" type="image/webp" href="images/home/io-chatbot.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --cyan: #00dcca;
+      --deep: #009e91;
+      --black: #07100f;
+      --muted: #64716c;
+      --line: #dce7e3;
+      --pale: #f3f9f7;
+      --navy: #050707;
+      --blue: #00d8c5;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: linear-gradient(135deg, #050707 0%, #0a1414 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+    }
+
+    /* Animated background elements */
+    .bg-decoration {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .blob {
+      position: absolute;
+      opacity: 0.15;
+      mix-blend-mode: screen;
+    }
+
+    .blob-1 {
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, var(--cyan) 0%, transparent 70%);
+      border-radius: 50%;
+      top: -200px;
+      right: -200px;
+      animation: float 20s ease-in-out infinite;
+    }
+
+    .blob-2 {
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, var(--blue) 0%, transparent 70%);
+      border-radius: 50%;
+      bottom: -150px;
+      left: -150px;
+      animation: float 25s ease-in-out infinite reverse;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(30px, -30px); }
+    }
+
+    /* Main content */
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      margin-bottom: 60px;
+      animation: slideDown 0.8s ease-out;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .content {
+      animation: slideUp 0.8s ease-out;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 10px 20px;
+      background: rgba(0, 220, 202, 0.1);
+      border: 1px solid var(--cyan);
+      border-radius: 50px;
+      color: var(--cyan);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 30px;
+      letter-spacing: 0.5px;
+    }
+
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--blue) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 50px;
+      line-height: 1.7;
+    }
+
+    /* Countdown timer */
+    .countdown {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      margin-bottom: 60px;
+      flex-wrap: wrap;
+    }
+
+    .countdown-item {
+      background: rgba(0, 220, 202, 0.05);
+      border: 1px solid rgba(0, 220, 202, 0.2);
+      border-radius: 12px;
+      padding: 25px 20px;
+      min-width: 100px;
+      backdrop-filter: blur(10px);
+      transition: all 0.3s ease;
+    }
+
+    .countdown-item:hover {
+      border-color: var(--cyan);
+      background: rgba(0, 220, 202, 0.1);
+      transform: translateY(-5px);
+    }
+
+    .countdown-number {
+      font-family: 'Manrope', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--cyan);
+      display: block;
+      line-height: 1;
+    }
+
+    .countdown-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Email signup form */
+    .signup-form {
+      display: flex;
+      gap: 10px;
+      max-width: 500px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .signup-form input {
+      flex: 1;
+      min-width: 250px;
+      padding: 16px 24px;
+      border: 1px solid var(--line);
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .signup-form input::placeholder {
+      color: var(--muted);
+    }
+
+    .signup-form input:focus {
+      outline: none;
+      border-color: var(--cyan);
+      background: rgba(0, 220, 202, 0.1);
+      box-shadow: 0 0 20px rgba(0, 220, 202, 0.2);
+    }
+
+    .signup-form button {
+      padding: 16px 35px;
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--blue) 100%);
+      border: none;
+      border-radius: 50px;
+      color: #050707;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .signup-form button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(0, 220, 202, 0.3);
+    }
+
+    .signup-form button:active {
+      transform: translateY(0);
+    }
+
+    .form-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 15px;
+    }
+
+    /* Social links */
+    .social-links {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 60px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(0, 220, 202, 0.1);
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      border: 1px solid rgba(0, 220, 202, 0.2);
+      border-radius: 50%;
+      color: var(--cyan);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      font-size: 1.3rem;
+    }
+
+    .social-link:hover {
+      border-color: var(--cyan);
+      background: rgba(0, 220, 202, 0.1);
+      transform: translateY(-5px);
+    }
+
+    /* Animations */
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: clamp(1.8rem, 5vw, 2.8rem);
+        margin-bottom: 15px;
+      }
+
+      .subtitle {
+        font-size: 1rem;
+        margin-bottom: 40px;
+      }
+
+      .countdown {
+        gap: 10px;
+        margin-bottom: 40px;
+      }
+
+      .countdown-item {
+        padding: 18px 15px;
+        min-width: 80px;
+      }
+
+      .countdown-number {
+        font-size: 1.8rem;
+      }
+
+      .signup-form {
+        gap: 8px;
+      }
+
+      .signup-form input {
+        min-width: 200px;
+        padding: 14px 20px;
+        font-size: 0.9rem;
+      }
+
+      .signup-form button {
+        padding: 14px 30px;
+        font-size: 0.85rem;
+      }
+
+      .logo {
+        margin-bottom: 40px;
+      }
+
+      .social-links {
+        margin-top: 40px;
+        padding-top: 30px;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Background decorations -->
+  <div class="bg-decoration">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Main content -->
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+      <!-- <svg width="150" height="50" viewBox="0 0 150 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="40" font-family="Manrope, sans-serif" font-size="40" font-weight="800" fill="white" letter-spacing="-1">
+          SOURCE
+        </text>
+        <rect x="115" y="8" width="30" height="30" rx="6" fill="#00dcca"/>
+        <text x="119" y="34" font-family="Manrope, sans-serif" font-size="24" font-weight="800" fill="#050707">
+          i
+        </text>
+      </svg> -->
+
+      <img src="images/home/logoTM.png" alt="" style="background-color: white; ">
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <div class="badge">
+        <i class="bi bi-lightning-fill" style="margin-right: 8px;"></i>
+        Something Exciting is Coming
+      </div>
+
+      <h1>We're Building<br><span>Something Amazing</span></h1>
+
+      <p class="subtitle">
+        A powerful new feature is on its way. Get notified the moment we launch and be among the first to experience it.
+      </p>
+
+      <!-- Countdown timer -->
+      <div class="countdown">
+        <div class="countdown-item">
+          <span class="countdown-number" id="days">0</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="hours">0</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="minutes">0</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="seconds">0</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <!-- Signup form -->
+      <form class="signup-form" id="emailForm">
+        <input
+          type="email"
+          placeholder="Enter your email address"
+          required
+          id="emailInput"
+        >
+        <button type="submit">Notify Me</button>
+      </form>
+      <p class="form-note">🔒 No spam, just excitement. Unsubscribe anytime.</p>
+
+      <!-- Social links -->
+      <div class="social-links">
+        <a href="https://linkedin.com/company/sourceio/" class="social-link" target="_blank" title="LinkedIn">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="https://instagram.com/source_io_technologies/" class="social-link" target="_blank" title="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
+        <a href="https://facebook.com/sourceiotech/" class="social-link" target="_blank" title="Facebook">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="https://youtube.com/@SourceIOTechnologies" class="social-link" target="_blank" title="YouTube">
+          <i class="bi bi-youtube"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Countdown timer
+    function updateCountdown() {
+      // Set launch date to 30 days from now
+      const launchDate = new Date();
+      launchDate.setDate(launchDate.getDate() + 30);
+
+      function calculate() {
+        const now = new Date().getTime();
+        const timeLeft = launchDate.getTime() - now;
+
+        if (timeLeft < 0) {
+          document.getElementById('days').textContent = '0';
+          document.getElementById('hours').textContent = '0';
+          document.getElementById('minutes').textContent = '0';
+          document.getElementById('seconds').textContent = '0';
+          return;
+        }
+
+        const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+        document.getElementById('days').textContent = String(days).padStart(2, '0');
+        document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+        document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+      }
+
+      calculate();
+      setInterval(calculate, 1000);
+    }
+
+    updateCountdown();
+
+    // Email form handling
+    document.getElementById('emailForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = document.getElementById('emailInput').value;
+
+      // Show success message
+      const button = this.querySelector('button');
+      const originalText = button.textContent;
+      button.textContent = '✓ Thank you!';
+      button.style.background = 'linear-gradient(135deg, #009e91 0%, #00b8a8 100%)';
+
+      // Reset after 3 seconds
+      setTimeout(() => {
+        button.textContent = originalText;
+        button.style.background = '';
+        this.reset();
+      }, 3000);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* CSS Custom Properties - Theming and Design Tokens */
+:root {
+  /* Primary Colors */
+  --cyan: #00dcca;
+  --deep: #009e91;
+  --black: #07100f;
+  --muted: #64716c;
+  --line: #dce7e3;
+  --pale: #f3f9f7;
+
+  /* Legacy Variables (for compatibility) */
+  --navy: #050707;
+  --navy2: #101414;
+  --ink: #080c0c;
+  --blue: #00d8c5;
+  --white: #fff;
+  --radius: 26px;
+}

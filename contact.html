@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Talk to SourceIO about digital transformation, website development, software, digital marketing and development outsourcing.">
+  <meta name="theme-color" content="#050707">
+  <title>Contact SourceIO | Let's Build What's Next</title>
+
+    <!-- Favicon -->
+<link rel="icon" type="image/webp" href="images/home/io-chatbot.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/pages/contact.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SourceIO",
+    "url": "https://sourceio.com",
+    "description": "Digital transformation, website development, software development, and digital marketing company"
+  }
+  </script>
+</head>
+
+<body>
+
+  <div id="site-header" data-include="partials/header.html"></div>
+
+  <!-- PAGE-CONTENT:START -->
+  <main class="contact-page">
+    <!-- Hero Section -->
+    <section class="contact-hero">
+      <div class="wrap hero-layout">
+        <div>
+          <span class="eyebrow" style="color:var(--cyan)">LET'S TALK</span>
+          <h1>Let's build<br>what's <span>next.</span></h1>
+          <p class="hero-copy">Have a challenge to solve or an idea to bring to life? Tell us where you want to go.
+            We'll help you work out the right next step.</p>
+        </div>
+        <aside class="hero-aside">
+          <strong>One team.</strong>
+          <p>Digital transformation, software, websites and marketing — connected around your business goals.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-main" id="contact">
+      <div class="wrap contact-layout">
+        <aside class="contact-info">
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2>Good things start with a conversation.</h2>
+          <p>Share a little about your business and what you're looking to achieve. The SourceIO team will take it from
+            there.</p>
+          <div class="info-list">
+            <div class="info-item"><span class="info-icon">⌖</span>
+              <div><small>Our base</small><strong>3a+3b/1, Omkar Chambers, 2nd Floor, Sr No 70, Samarth Nagar, New
+                  Sangavi, Pimpri-Chinchwad, Pune, Maharashtra 411061Pimpri-Chinchwad, Pune</strong></div>
+            </div>
+            <div class="info-item"><span class="info-icon">☎</span>
+              <div><small>Call us</small><strong data-phone-link>+91-9823717887</strong></div>
+            </div>
+            <div class="info-item"><span class="info-icon">✉</span>
+              <div><small>Email us</small><strong data-email-link>contact@sourceiotech.com</strong></div>
+            </div>
+          </div>
+          <div class="info-note"><b>No pressure. No generic pitch.</b><br>Just a focused conversation about your goals
+            and how we can help.</div>
+        </aside>
+
+        <div class="form-panel">
+          <div class="form-heading">
+            <div>
+              <h2>Tell us about your project</h2>
+              <p>Fill in the details below and we'll get back to you.</p>
+            </div>
+            <span class="required-note">* Required fields</span>
+          </div>
+          <form class="lead-form contact-form" id="sourceioContactForm">
+            <div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text"
+                placeholder="Your name" autocomplete="name" required></div>
+            <div class="field"><label for="email">Work email *</label><input id="email" name="email" type="email"
+                placeholder="you@company.com" autocomplete="email" required></div>
+            <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel"
+                placeholder="+91-9823717887" autocomplete="tel" required></div>
+            <div class="field"><label for="company_name">Company name *</label><input id="company_name"
+                name="company_name" type="text" placeholder="Your company" autocomplete="organization" required></div>
+            <input type="text" name="company" tabindex="-1" autocomplete="off" style="display:none;">
+            <input type="hidden" name="ts" value="">
+            <div class="field"><label for="industry">Industry *</label><select id="industry" name="industry" required>
+                <option value="" disabled selected>Select your industry</option>
+                <option>Healthcare</option>
+                <option>Manufacturing &amp; Engineering</option>
+                <option>Technology / SaaS</option>
+                <option>Retail &amp; E-commerce</option>
+                <option>Professional Services</option>
+                <option>Real Estate</option>
+                <option>Other</option>
+              </select></div>
+            <div class="field"><label for="service">What do you need help with? *</label><select id="service"
+                name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>Digital Transformation</option>
+                <option>Website Development</option>
+                <option>Software Development</option>
+                <option>Digital Marketing</option>
+                <option>Development Outsourcing</option>
+                <option>SourceIO Products</option>
+                <option>Not sure yet</option>
+              </select></div>
+            <div class="field full"><label for="message">Tell us a little about your project</label><textarea
+                id="message" name="message"
+                placeholder="What's the challenge you're trying to solve or the goal you're working towards?"></textarea>
+            </div>
+            <div class="form-alert d-none" role="alert"></div>
+            <div class="form-status" id="formStatus" role="status">Thanks for reaching out! This demo form is ready to
+              connect to your email or CRM. No message has been sent yet.</div>
+            <div class="submit-row"><button class="submit-btn form-submit-btn js-button" type="submit"><span
+                  class="button__inner"><span class="button__text js-button__text">Send enquiry</span><span
+                    class="button__hover js-button__hover">Send enquiry</span></span> <span>↗</span></button><span
+                class="privacy-note">We reply within 24 hours.<br>No spam, ever.</span></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Happens Next Section -->
+    <section class="expect-section">
+      <div class="wrap">
+        <div class="expect-heading">
+          <span class="eyebrow">WHAT HAPPENS NEXT</span>
+          <h2>A simple start to <span>something better.</span></h2>
+          <p>We keep the first step clear, useful and focused on your business.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="step-no">01 / YOU SHARE</span>
+            <h3>Tell us what you need</h3>
+            <p>Give us the context, challenge or opportunity you're exploring.</p>
+          </article>
+          <article class="step"><span class="step-no">02 / WE LISTEN</span>
+            <h3>We understand your goals</h3>
+            <p>Our team reviews your enquiry and gets in touch to learn more.</p>
+          </article>
+          <article class="step"><span class="step-no">03 / WE PLAN</span>
+            <h3>Map the next step</h3>
+            <p>We'll discuss a practical way forward that fits your business.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- PAGE-CONTENT:END -->
+
+  <div id="site-footer" data-include="partials/footer.html"></div>
+  <div id="floating-buttons" data-include="partials/floating-buttons.html"></div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Floating Chatbot -->
+  <div class="chatbot-widget">
+    <div class="chatbot-button" id="chatbotBtn">
+      <img src="images/home/io-chatbot.webp" alt="" style="height: 40px; width: 50px;">
+    </div>
+    <div class="chatbot-panel" id="chatbotPanel">
+      <div class="chatbot-header">
+        <div class="header-content">
+          <h3>Let's Talk! 💬</h3>
+          <p class="header-subtitle">We're here to help your business grow</p>
+        </div>
+        <button class="chatbot-close" id="chatbotClose">&times;</button>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="chatbot-tabs">
+        <button class="tab-btn active" data-tab="chat">
+          <i class="bi bi-chat-left-text"></i> Chat
+        </button>
+        <button class="tab-btn" data-tab="faq">
+          <i class="bi bi-question-circle"></i> FAQ
+        </button>
+        <button class="tab-btn" data-tab="info">
+          <i class="bi bi-person-lines-fill"></i> Get Help
+        </button>
+      </div>
+
+      <!-- Chat Tab -->
+      <div class="tab-content active" id="chat-tab">
+        <div class="chatbot-messages" id="chatbotMessages">
+          <div class="message bot-message">
+            <p>Hi there! 👋 How can we help you today?</p>
+          </div>
+        </div>
+        <div class="chatbot-input-area">
+          <input type="text" id="chatbotInput" placeholder="Type your message..." class="chatbot-input">
+          <button id="chatbotSend" class="chatbot-send"><i class="bi bi-send-fill"></i></button>
+        </div>
+      </div>
+
+      <!-- FAQ Tab -->
+      <div class="tab-content" id="faq-tab">
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question"
+              data-answer="We offer digital transformation, website development, custom software, and digital marketing services.">
+              <span>What services do you offer?</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question"
+              data-answer="Our pricing is customized based on your project scope, requirements, and complexity. We offer flexible plans to fit different budgets.">
+              <span>How much does it cost?</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question"
+              data-answer="Yes! We work with businesses of all sizes - from startups to enterprises. We tailor our solutions to match your specific needs.">
+              <span>Do you work with small businesses?</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question"
+              data-answer="Absolutely! We provide ongoing support, maintenance, and updates to ensure your solution works perfectly long-term.">
+              <span>Is there post-launch support?</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question"
+              data-answer="Most projects take 4-12 weeks depending on scope. We'll provide a detailed timeline during your initial consultation.">
+              <span>How long do projects take?</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Company Info Tab -->
+      <div class="tab-content" id="info-tab">
+        <div class="info-form">
+          <h4>Let us know about your company</h4>
+          <p class="form-subtitle">We'll provide tailored recommendations</p>
+
+          <div class="form-group">
+            <label>Company Name</label>
+            <input type="text" class="form-input" placeholder="Your company name">
+          </div>
+
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" class="form-input" placeholder="Your full name">
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" class="form-input" placeholder="your@email.com">
+          </div>
+
+          <div class="form-group">
+            <label>What are you looking for?</label>
+            <select class="form-input">
+              <option value="">Select a service...</option>
+              <option value="digital-transform">Digital Transformation</option>
+              <option value="website">Website Development</option>
+              <option value="software">Custom Software</option>
+              <option value="marketing">Digital Marketing</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Tell us about your needs</label>
+            <textarea class="form-input form-textarea" placeholder="Brief description of your project..."></textarea>
+          </div>
+
+          <button class="btn btn-submit">Send Request <i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Configuration and Scripts -->
+  <script src="js/site-config.js"></script>
+  <script src="js/include.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages/contact.js"></script>
+
+  <!-- Email Form Handler -->
+  <script src="/js/form-handler.js"></script>
+
+</body>
+
+</html>
